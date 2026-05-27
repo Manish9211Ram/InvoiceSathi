@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest
+.pytest_cache/
+
+# Virtual Environments
+venv/
+venv_313/
+.venv/
+env/
+ENV/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Local configuration
+.env

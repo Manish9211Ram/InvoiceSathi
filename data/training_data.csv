@@ -1,0 +1,50 @@
+text,category
+Blue Dart courier charges for warehouse delivery,Logistics
+DHL shipping costs for goods,Logistics
+Gasoline for delivery truck,Logistics
+Storage fees for products,Logistics
+Rental of forklift for warehouse,Logistics
+FedEx freight charges for bulk shipment,Logistics
+Last mile delivery partner invoice,Logistics
+Truck rental for interstate goods transport,Logistics
+Monthly internet bill,Utilities
+Electricity bill for office,Utilities
+Water bill,Utilities
+Gas supply bill for office kitchen,Utilities
+Broadband connection renewal,Utilities
+Municipal water supply charges,Utilities
+Office electricity consumption bill,Utilities
+Telephone landline bill,Utilities
+Purchase of printer paper and ink cartridges,Office Supplies
+Pens and notebooks and staplers order,Office Supplies
+Office cleaning supplies,Office Supplies
+Whiteboard markers and erasers,Office Supplies
+Desk organizers and file folders,Office Supplies
+Sticky notes and highlighters bulk order,Office Supplies
+A4 paper ream purchase for printing,Office Supplies
+Toner cartridge replacement for laser printer,Office Supplies
+AWS monthly cloud hosting bill,Cloud/Software
+Microsoft Office 365 subscription,Cloud/Software
+Google Cloud Platform usage,Cloud/Software
+Zoom video conferencing service,Cloud/Software
+Digital Ocean server costs,Cloud/Software
+GitHub Enterprise annual license,Cloud/Software
+Slack team subscription renewal,Cloud/Software
+Jira software project management license,Cloud/Software
+Heroku dynos monthly charges,Cloud/Software
+Flight ticket to New York,Travel
+Hotel stay for business trip,Travel
+Train ticket to London,Travel
+Uber ride for client meeting,Travel
+Airport cab charges for team offsite,Travel
+Business class airfare to Singapore,Travel
+Conference hotel accommodation 3 nights,Travel
+Ola cab receipt for vendor visit,Travel
+New stock of electronic components,Inventory
+Purchase of raw materials for production,Inventory
+Bulk purchase of packaging materials,Inventory
+Warehouse stock replenishment order,Inventory
+Raw cotton bales procurement,Inventory
+Steel rods purchase for manufacturing,Inventory
+Plastic granules inventory restock,Inventory
+Spare parts procurement for machinery,Inventory
